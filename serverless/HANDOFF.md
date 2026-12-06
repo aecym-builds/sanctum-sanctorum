@@ -24,6 +24,7 @@ Full build plan: PLAN.md in this folder (`~/workspace/sanctum-serverless/PLAN.md
   (table DSL + migrations). Full Bot API via `api`. Upload ≤50 MB/file
   (10 MB photo); download via getFile ≤20 MB. Outbound `fetch`, response
   capped 30 MB. Platform manages the webhook.
+- **WAITLIST — BLOCKED (Dec 6, 2026, 13:03 IST, verified live in BotFather):** Serverless is in beta behind a waitlist. BotFather → @SanctumVaultBot → Serverless shows "Serverless beta" with a "Get access to Serverless" button only — NO on/off toggle, NO CLI access token. Access was requested (button tapped) and the screen now reads "You're on the waitlist — Access is granted gradually. We'll notify you as soon as you're in." THE PORT CANNOT START until Telegram grants access to this account. Do not attempt scaffold/login until the grant notice arrives (it will come to the owner's Telegram; the daily Telegram watch covers it). The "one human step" below becomes live only after the grant.
 - **Verified ABSENT from the docs:** no cron/scheduler, no quota, no timeout,
   no env/secrets store for code, no pricing, no DB size cap. (Text searches:
   `cron`, `schedule`, `quota`, `timeout` — 0 matches each.)
